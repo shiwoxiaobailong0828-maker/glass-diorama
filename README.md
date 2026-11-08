@@ -10,7 +10,7 @@
 
 ## 在线看
 
-**https://shiwoxiaobailong0828-maker.github.io/glass-diorama/**
+**https://shiwoxiaobailong.me/glass-diorama/**
 
 ## 里面有什么
 
