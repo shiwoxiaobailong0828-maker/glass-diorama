@@ -1,0 +1,15 @@
+# 构建产物：由 tools/build.ps1 从 CDN 生成
+.cache/
+src/vendor/
+
+# 录制中间文件
+frames.bin
+*.tmp
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
